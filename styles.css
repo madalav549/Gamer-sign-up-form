@@ -1,4 +1,4 @@
-/*Set up*/
+/*Set up start*/
 
 /*Fonts setup start*/
 
@@ -47,7 +47,7 @@
   --font-1-weight: 800;
   --font-2: "JetBrains Mono";
   --font-2-weight-1: 400;
-  --font-2-weight-1: 700;
+  --font-2-weight-2: 700;
 
 }
 
@@ -65,3 +65,5 @@ html{
   font-size: 16px;
   scroll-behavior: smooth;
 }
+
+/*Setup end*/
