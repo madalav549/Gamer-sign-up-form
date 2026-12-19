@@ -3,151 +3,191 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  <link rel="stylesheet" href="./styles.css">
-
+  <link rel="stylesheet" href="styles.css">
   <title>Frontend Mentor | Gamer sign-up form</title>
-
   <style>
     .attribution { font-size: 0.6875rem; text-align: center; }
     .attribution a { color: hsl(228, 45%, 44%); }
   </style>
 </head>
 <body>
-  <main class="main-container">
-    <section class="left-section">
-      <article class="left-section-header">
-        <img src="./assets/images/logo.svg" alt="logo" class="logo">
-        <strong class="ready-count-mobile"><span>0/5</span> ready</strong>
-      </article>
-      <article class="hero-section">
-        <h1><span>//</span>Join the nexus</h1>
-        <p>Initialize your NEONCORE identity</p>
-        <hr>
-        <div class="hero-section-first-section">
-          <div class="operator-info">
-            <p>Operator ID</p>
-            <p id="operator-id">Unassigned</p>
-          </div>
-          <strong class="ready-count-desktop"><span>0</span>/5 ready</strong>
+
+  <main class="maint-container">
+
+    <section class="section-1">
+
+      <div class="header">
+        <img class="logo" src="./assets/images/logo.svg" alt="logo">
+        <div class="ready-count-container">
+          <p><span class="ready-count">0</span>/5 ready</p>
         </div>
-      </article>
-      <article class="gamer-info">
-        <div class="callsign">
-          <p>Callsign</p>
+      </div>
+
+      <h1><span>//</span> Join the nexus</h1>
+
+      <p>Initialize your NEONCORE identity</p>
+
+      <hr>
+
+    </section>
+
+    <section class="section-2">
+
+      <div class="operator-id-container">
+
+        <p>Operator ID</p>
+
+        <p class="operator-id">Unassigned</p>
+
+      </div>
+
+      <div class="ready-count-container">
+        <p><span class="ready-count">0</span>/5 ready</p>
+      </div>
+
+      <article class="player-info">
+
+        <div>
+          <p>callsign</p>
           <hr>
-          <span class="status">Pending</span>
+          <p class="callsign">Pending</p>
         </div>
-        <div class="email">
+
+        <div>
           <p>email</p>
           <hr>
-          <span class="status">Pending</span>
+          <p class="email">Pending</p>
         </div>
-        <div class="password">
+
+        <div>
           <p>password</p>
           <hr>
-          <span class="status">Pending</span>
+          <p class="password">Pending</p>
         </div>
-        <div class="password-confirmation">
-          <p>confirmation</p>
+
+        <div>
+          <p>confirm</p>
           <hr>
-          <span class="status">Pending</span>
+          <p class="confirm">Pending</p>
         </div>
-        <div class="terms">
+
+        <div>
           <p>terms</p>
           <hr>
-          <span class="status">Pending</span>
+          <p class="terms">required</p>
         </div>
+
       </article>
+
     </section>
-    <section class="right-section">
-      <div class="right-section-header">
-        <p>New operator</p>
-        <p>All fields required</p>
-        <p>All required</p>
+
+    <form class="section-3 sign-up-form" novalidate>
+
+      <div class="form-header">
+
+        <div>
+          <strong>New operator</strong>
+          <p>All required</p>
+          <p>All fields required</p>
+        </div>
+
+        <hr>
+
       </div>
-      <hr>
-      <form novalidate>
-        <div class="callsign">
-          <label for="callsign"><span>></span> Callsign</label>
-          <input type="text" placeholder="e.g. Vortex_07" id="callsign">
-          <p class="input-helper-text">3–20 characters: letters, numbers, _ or -</p>
-          <div class="error-message-wrapper">
-            <img src="./assets/images/icon-alert.svg" alt="alert icon">
-            <p>Use at least 3 characters</p>
-          </div>
+
+      <div class="callsign-container">
+        <label for="callsign"><span>></span> Callsign</label>
+        <input type="text" placeholder="e.g. Vortex_07" id="call-sign" name="callsign">
+        <div class="call-sign-error-state">
+          <img src="./assets/images/icon-alert.svg" alt="error alert icon">
+          <p class="call-sign-error-message"></p><!--Come here this thing has more than one error messages depending on input state find the original HTML has them look into that-->
         </div>
-        <div class="email">
-          <label for="email"><span>></span> Email</label>
-          <input type="email" id="email" placeholder="you@example.com">
-          <div class="error-message-wrapper">
-            <img src="./assets/images/icon-alert.svg" alt="alert icon">
-            <p>Enter a valid email, like you@example.com
-            </p>
-          </div>
+        <p class="helper-text">3–20 characters: letters, numbers, _ or -</p>
+      </div>
+
+      <div class="email-container">
+        <label for="email"><span>></span> Email</label>
+        <input type="email" placeholder="you@example.com" id="email" name="email">
+        <div class="email-error-state">
+          <img src="./assets/images/icon-alert.svg" alt="error alert icon">
+          <p class="email-error-message">Enter a valid email, like you@example.com</p>
         </div>
-        <div class="password">
-          <label for="password"><span>></span> Password</label>
-          <div class="input-wrapper">
-            <input type="password" id="password">
-            <button class="hide-password" type="button">
-              <img src="./assets/images/icon-eye.svg" alt="hide password">
-            </button>
-            <button class="show-password" type="button">
-              <img src="./assets/images/icon-eye-off.svg" alt="show password">
-            </button>
-          </div>
-          <div class="password-meter">
-            <div class="bar"></div>
-            <div class="bar"></div>
-            <div class="bar"></div>
-            <div class="bar"></div>
-          </div>
-          <p class="input-helper-text">Use at least 8 characters</p>
-          <div class="error-message-wrapper">
-            <div>
-              <img src="./assets/images/icon-alert.svg" alt="alert icon">
-              <p>Use at least 8 characters</p>
-            </div>
-            <p class="password-strength-message">Weak</p>
-          </div>
+      </div>
+
+      <div class="password-container">
+        <label for="password"><span>></span> Password</label>
+        <div class="password-wrapper">
+          <input type="password" id="password" name="email">
+          <img src="./assets/images/icon-tick-20.svg" alt="desktop strong password tick" class="desktop-password-tick">
+          <img src="./assets/images/icon-tick-16.svg" alt="mobile strong password tick" class="mobile-password-tick">
+          <button class="hide-password-btn"><img src="./assets/images/icon-eye.svg" alt="password hide icon" type="button"></button>
+          <button class="show-password-btn"><img src="./assets/images/icon-eye-off.svg" alt="password show icon" type="button"></button>
         </div>
-        <div class="password-confirmation">
-          <label for="confirmation"><span>></span> Confirm password</label>
-          <div class="input-wrapper">
-            <input type="text" id="confirmation">
-            <button class="hide-password" type="button">
-              <img src="./assets/images/icon-eye.svg" alt="hide password">
-            </button>
-            <button class="show-password" type="button">
-              <img src="./assets/images/icon-eye-off.svg" alt="show password">
-            </button>
-          </div>
-          <div class="error-message-wrapper">
-            <img src="./assets/images/icon-alert.svg" alt="alert icon">
-            <p>Passwords don't match</p>
-          </div>
+        <div class="strength-bars">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
         </div>
-        <div class="terms">
-          <div>
-            <input type="checkbox" id="terms">
-            <label for="terms">I accept the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</label>
+        <p class="helper-text">At least 8 characters</p>
+        <div class="password-error-state">
+          <div class="error-message-container">
+            <img src="./assets/images/icon-alert.svg" alt="error alert icon">
+            <p class="password-error-message"></p><!--Come here this thing has more than one error messages depending on input state find the original HTML has them look into that-->
           </div>
-          <div class="error-message-wrapper">
-          <img src="./assets/images/icon-alert.svg" alt="alert icon">
-          <p>Accept the terms to continue</p>
+          <p class="strength-message"></p><!--Come here this thing has more than one error messages depending on input state find the original HTML has them look into that-->
         </div>
+      </div>
+
+      <div class="confirmation-container">
+        <label for="confirmation"><span>></span> Confirm password</label>
+        <div class="confirmation-wrapper">
+          <input type="confirmation" id="text" name="confirmation">
+          <button class="hide-confirmation-btn"><img src="./assets/images/icon-eye.svg" alt="confirmation hide icon" type="button"></button>
+          <button class="show-confirmation-btn"><img src="./assets/images/icon-eye-off.svg" alt="confirmation show icon" type="button"></button>
         </div>
-        <button id="submit-button" type="button">Initialize account</button>
+        <div class="confirmation-error-state">
+          <img src="./assets/images/icon-alert.svg" alt="error alert icon">
+          <p class="confirmation-error-message"></p><!--Come here this thing has more than one error messages depending on input state find the original HTML has them look into that-->
+        </div>
+      </div>
+
+      <div class="terms-container">
+        <input type="checkbox" id="terms" name="terms">
+        <label>I accept the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</label>
+        <div class="terms-error-state">
+          <img src="./assets/images/icon-alert.svg" alt="error alert icon">
+          <p class="terms-error-message">Accept the terms to continue</p>
+        </div>
+      </div>
+
+      <div class="log-in-container">
+        <button type="button" class="submit-btn">Initialize account</button>
         <p>Already an operator? <a href="#">Log in</a></p>
-      </form>
+      </div>
+
+    </form>
+
+    <section class="section-form">
+
+      <img src="./assets/images/icon-hex-check.svg" alt="hex icon">
+
+      <h2><span>// </span>Handshake complete</h2>
+      <p>Operator <span class="operator-id"></span> provisioned. Your account is ready.</p>
+
+      <button class="continue-btn">Continue to log in</button>
+
     </section>
+
   </main>
+
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
     Coded by <a href="#">Vincent</a>.
   </footer>
+
   <script src="script.js"></script>
+
 </body>
 </html>
