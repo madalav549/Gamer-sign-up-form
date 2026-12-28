@@ -132,12 +132,12 @@ h1 span{
 }
 
 .section-1 p{
-  margin-top: 0.5rem;
+  margin-top: 1rem;
   color: var(--Neutral-400);
   font-family: var(--font-2);
   font-size: 0.81rem;
   font-weight: var(--font-2-weight-1);
-  letter-spacing: 0.16em;
+  letter-spacing: 0.04em;
 }
 
 .section-1 hr{
@@ -147,4 +147,31 @@ h1 span{
 }
 
 /*Section 1 end*/
+
+/*Section 2 start*/
+
+.section-2{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.operator-id-container{
+  display: flex;
+  flex-direction: row;
+  margin-top: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-1);
+  color: var(--Neutral-500);
+  letter-spacing: 0.04em;
+  font-size: 0.81rem;
+}
+
+.section-1 .ready-count-container, .player-info{
+  display: none;
+}
+
+/*Section 2 end*/
 
