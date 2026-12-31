@@ -169,9 +169,350 @@ h1 span{
   font-size: 0.81rem;
 }
 
-.section-1 .ready-count-container, .player-info{
+.section-2 .ready-count-container, .player-info{
   display: none;
 }
 
 /*Section 2 end*/
 
+/*Section 3/form/Section 4 start*/
+
+.section-3,
+.section-4{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border: var(--Neutral-800) solid 0.1rem;
+  margin-top: 2rem;
+  background-color: var(--Neutral-900);
+  padding: 1rem;
+  position: relative;
+}
+
+.section-3::after,
+.section-3::before,
+.section-4::after,
+.section-4::before{
+  content: "";
+  position: absolute;
+  height: 1.7rem;
+  width: 1.7rem;
+  border: var(--Lime-500) 0.2rem solid;
+}
+
+.section-3::after,
+.section-4::after{
+  top: 0;
+  left: 0;
+  border-bottom: none;
+  border-right: none;
+}
+
+.section-3::before,
+.section-4::before{
+  bottom: 0;
+  right: 0;
+  border-top: none;
+  border-left: none;
+}
+
+.form-header{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.7rem;
+}
+
+.form-header div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-1);
+  font-size: 0.87rem;
+  letter-spacing: 0.04em;
+}
+
+.form-header div strong{
+  color: var(--Neutral-100);
+}
+
+.form-header div p{
+  color: var(--Neutral-400);
+}
+
+.form-header div .desktop{
+  display: none;
+}
+
+.form-header hr{
+  width: 100%;
+  border: var(--Neutral-800) solid 0.1rem;
+  margin-bottom: 2rem;
+}
+
+/*Callsign/email/password/confirmation/terms input fields start*/
+
+.callsign-container,
+.email-container, 
+.password-container,
+.confirmation-container,
+.terms-container,
+.log-in-container{
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-bottom: 2rem;
+}
+
+.callsign-container label, 
+.email-container label, 
+.password-container label,
+.confirmation-container label,
+.terms-wrapper label{
+  font-size: 0.87rem;
+  color: var(--Neutral-400);
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-1);
+  letter-spacing: 0.16rem;
+}
+
+.callsign-container label span, 
+.email-container label span,
+.password-container label span,
+.confirmation-container label span{
+  color: var(--Lime-700);
+}
+
+.callsign-wrapper, 
+.email-wrapper,
+.password-wrapper,
+.confirmation-wrapper,
+.log-in-container button{
+  width: 100%;
+  height: 3rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border: var(--Neutral-800) solid 0.17rem;
+  background-color: var(--Neutral-950);
+}
+
+.callsign-wrapper:focus-within, 
+.email-wrapper:focus-within,
+.password-wrapper:focus-within,
+.confirmation-wrapper:focus-within{
+  outline: none;
+  border: var(--Neutral-400) solid 0.17rem;
+}
+
+.callsign-wrapper input, 
+.email-wrapper input,
+.password-wrapper input,
+.confirmation-wrapper input{
+  height: 100%;
+  background-color: var(--Neutral-950);
+  padding-left: 1rem;
+  flex: 1;
+  min-width: 0;
+  color: var(--Neutral-50);
+  text-transform: none;
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-2);
+  outline: none;
+  border: none;
+}
+
+.callsign-wrapper input::placeholder, 
+.email-wrapper input::placeholder{
+  color: var(--Neutral-400);
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-1);
+  font-size: 0.87rem;
+  letter-spacing: 0.04em;
+}
+
+.callsign-wrapper img, 
+.email-wrapper img,
+.password-wrapper > img,
+.confirmation-wrapper > img{
+  margin-right: 1rem;
+  display: none;
+}
+
+.callsign-error-state, 
+.email-error-state,
+.password-error-state,
+.confirmation-error-state,
+.terms-error-state{
+  display: none;
+}
+
+.callsign-container .helper-text,
+.password-container .helper-text{
+  font-size: 0.73rem;
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-1);
+  text-transform: none;
+  color: var(--Neutral-400);
+}
+
+/*Calssign/email/password/confirmation/terms input fields end*/
+
+/*password/confirmation input fields start*/
+
+.hide-password-btn, 
+.show-password-btn,
+.hide-confirmation-btn,
+.show-confirmation-btn{
+  background-color: transparent;
+  margin-right: 1rem;
+  display: none;
+}
+
+.hide-password-btn,
+.hide-confirmation-btn{
+  display: flex;
+}
+
+.strength-bars{
+  display: flex;
+  flex-direction: row;
+  gap: 0.3rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bar{
+  height: 0.3rem;
+  width: calc(100% / 4);
+  background-color: var(--Neutral-700);
+}
+
+/*password/confirmation input fields end*/
+
+/*terms input field start*/
+
+.terms-container{
+  align-items: flex-start;
+}
+
+.terms-wrapper{
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.terms-wrapper input{
+  appearance: none;
+  height: 2rem;
+  width: 3rem;
+  background-color: var(--Neutral-950);
+  border: var(--Neutral-800) solid 0.17rem;
+}
+
+.terms-wrapper input:checked{
+  background-color: var(--Lime-500);
+  background-image: url(".//assets/images/icon-tick-16.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.terms-wrapper label{
+  text-transform: none;
+  letter-spacing: normal;
+  line-height: 2;
+}
+
+.terms-wrapper label a,
+.log-in-container p a{
+  color: var(--Lime-500);
+  text-decoration: underline dotted;
+  text-transform: capitalize;
+}
+
+/*terms input field end*/
+
+.log-in-container button{
+  background-color: var(--Lime-500);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  color: var(--Neutral-950);
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-2);
+  letter-spacing: 0.16rem;
+}
+
+.log-in-container p{
+  text-transform: none;
+  font-size: 0.95rem;
+  color: var(--Neutral-400);
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-1);
+  letter-spacing: normal;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.log-in-container p a{
+  font-size: 0.87rem;
+}
+
+/*Section 3/form/Section 4 end*/
+
+/*Section 4 start*/
+
+.section-4{
+  display: none;
+  gap: 1.5rem;
+}
+
+.section-4 img{
+  width: 5.5rem;
+}
+
+h2{
+  font-size: 1.6rem;
+  font-family: var(--font-1);
+  font-weight: var(--font-1-weight);
+  letter-spacing: normal;
+  color: var(--Neutral-50);
+  line-height: 1.7;
+}
+
+h2 span{
+  color: var(--Lime-500);
+  font-size: 1.6rem;
+  font-family: var(--font-1);
+  font-weight: var(--font-1-weight);
+}
+
+.section-4 p{
+  color: var(--Neutral-100);
+  text-transform: none;
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-1);
+  font-size: 1rem;
+}
+
+.section-4 button{
+  background-color: var(--Lime-500);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  color: var(--Neutral-950);
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-2);
+  letter-spacing: 0.16rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+/*Section 4 end*/
