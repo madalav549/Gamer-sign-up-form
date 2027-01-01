@@ -343,14 +343,6 @@ h1 span{
   display: none;
 }
 
-.callsign-error-state, 
-.email-error-state,
-.password-error-state,
-.confirmation-error-state,
-.terms-error-state{
-  display: none;
-}
-
 .callsign-container .helper-text,
 .password-container .helper-text{
   font-size: 0.73rem;
@@ -462,6 +454,75 @@ h1 span{
 .log-in-container p a{
   font-size: 0.87rem;
 }
+
+/*Error states start*/
+
+/*Callsign/email/password/confirmation/terms error states start*/
+
+.callsign-error-state,
+.email-error-state,
+.error-message-container,
+.confirmation-error-state,
+.terms-error-state
+{
+  display: none;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.callsign-error-state img,
+.email-error-state img,
+.error-message-container img,
+.confirmation-error-state img{
+  width: 0.87rem;
+}
+
+.callsign-error-message,
+.email-error-message,
+.password-error-message,
+.confirmation-error-message,
+.terms-error-message{
+  text-transform: none;
+  color: var(--Red-400);
+  letter-spacing: normal;
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-1);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.callsign-wrapper-error-state,
+.email-wrapper-error-state,
+.password-wrapper-error-state,
+.confirmation-wrapper-error-state,
+.terms-input-error-state
+{
+  border: var(--Red-400) solid 0.17rem;
+}
+
+/*Callsign/email/password/confirmation/terms error states end*/
+
+/*Password error state start*/
+
+.password-error-state{
+  display: none;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.strength-message{
+  color: var(--Red-400);
+  font-size: 0.75rem;
+  letter-spacing: 0.16rem;
+  font-family: var(--font-2);
+  font-weight: var(--font-2-weight-1)
+}
+
+/*Password states end*/
+
+/*Error states end*/
 
 /*Section 3/form/Section 4 end*/
 
